@@ -4,7 +4,92 @@
     --color-laptop:#FFA500;
     --color-desktop:#0000FF;
 
+/* Mobile -> 576px
+       Tablet -> 768px
+       Laptop -> 992px
+       Desktop -> 1200px */
+
+}
+
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+
+
+
+
+ 
+}
+
+body
+{
+    font-size:35px;
+    font-family:'Times New Roman', Times, serif;
 
 
 }
+.outer
+{
+    display:grid;
+    place-items:center;
+    background-color: azure;
+    height: 100vh;
+
+}
+
+.text
+{
+   font-size:1.5rem;
+
+}
+
+#size
+{
+    position:fixed;
+    top:60%;
+    left:50%;
+    transform:translateX(-50%);
+    color:purple;
+    font-size:35px;
+
+}
+
+@media screen and (min-width:576px)
+{
+    .outer
+    {
+     background-color:var(--color-mob)
+    }
+}
+
+@media screen and (min-width:768px)
+{
+    .outer
+    {
+     background-color:var(--color-tab)
+    }
+}
+
+
+@media screen and (min-width:992px)
+{
+    .outer
+    {
+     background-color:var(--color-laptop)
+    }
+}
+
+
+@media screen and (min-width:1200px)
+{
+    .outer
+    {
+     background-color:var(--color-desktop)
+    }
+}
+
+
+
+
 
